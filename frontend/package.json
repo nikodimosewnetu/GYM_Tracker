@@ -4,11 +4,11 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "build:css": "postcss src/index.css -o src/styles/output.css"
+    "build:css": "node init && postcss src/index.css -o src/styles/output.css"
   },
   "dependencies": {
     "@tailwindcss/postcss7-compat": "^2.2.17",

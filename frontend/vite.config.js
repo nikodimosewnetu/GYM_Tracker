@@ -9,4 +9,4 @@ export default defineConfig({
       external: []  // Add this line if you're explicitly excluding it
     }
   }
-})
+});
